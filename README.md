@@ -1,19 +1,7 @@
-# Hi there, I'm Souvik Saha ! 👋
+Souvik Saha | Java Backend Developer | 6+ Years Experience
 
-### 🔭 I’m currently working on ...
-- Guest Experience(http://aetheria.services) - Enhancing guest experience in hospital industry.
-
-### 🌱 I’m currently learning ...
-- Design Pattern and Microservices
-
-### 👯 I’m looking to collaborate on ...
-- Open source projects related to web accessibility.
-
-### 💬 Ask me about ...
-- Java , Spring Boot and database
-
-### 📫 How to reach me: ...
-- [LinkedIn](www.linkedin.com/in/sahaasouvik) | [Whatsapp](https://wa.me/919051866373) | [Personal Website](https://vyans.in)
-
-### ⚡ Fun fact: ...
-- I like development!
+- 6+ years of enterprise Java development.
+- Spring Boot and microservices expertise.
+- REST API development and distributed systems.
+- Kafka and PostgreSQL.
+- Production support and performance optimization.
